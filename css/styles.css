@@ -9,3 +9,4 @@
 .mark-percent{margin-top:3px;font-size:11px;color:var(--muted);font-weight:600}.muted-mark{color:var(--muted)}.modal-mark{margin-top:8px;padding-top:8px;border-top:1px solid rgba(38,75,126,.15)}.feedback-note{margin-top:8px;font-size:12px;line-height:1.5}.flat-table{border-radius:12px}.marks-summary .stat-card strong{font-size:25px}
 
 .calendar-day{min-width:0;overflow:hidden;overflow-wrap:anywhere}
+.admin-split>*{min-width:0}
